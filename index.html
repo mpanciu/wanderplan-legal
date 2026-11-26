@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WanderPlan – politica de confidențialitate</title>
+<!--
+  Public page for Google Play › App content › Privacy policy.
+  Provisional values for closed testing (operator = private person, personal
+  email). Before the public launch: operator (PFA/SRL), contact email, Supabase
+  region, and the analytics section when Sprint 14 adds analytics.
+  Source of truth for the text: the compliance Claude Doc (Sprint 12).
+-->
+<style>
+  :root { --bg: #F6F8F5; --card: #FFFFFF; --text: #17231B; --muted: #55635A; --accent: #2B5A3E; --border: #D5DED6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141C17; --card: #1C2620; --text: #E6EEE8; --muted: #A9B8AE; --accent: #9ED9B2; --border: #34433A; color-scheme: dark; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-left)) 48px; display: grid; gap: 20px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0; }
+  h2 { font-size: 18px; margin: 0 0 8px; }
+  section { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; display: grid; gap: 10px; }
+  p, li { margin: 0; }
+  ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-top: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Politica de confidențialitate WanderPlan</h1>
+  <p class="muted">Ultima actualizare: 26 noiembrie 2026</p>
+
+  <section>
+    <h2>1. Cine suntem</h2>
+    <p>WanderPlan este o aplicație de planificare a călătoriilor, publicată de Mihai Panciu, persoană fizică, care este operatorul datelor tale. Pentru orice întrebare sau cerere privind datele: <strong>mpanciu@gmail.com</strong>.</p>
+  </section>
+
+  <section>
+    <h2>2. Ce date prelucrăm</h2>
+    <ul>
+      <li><strong>Identificatorul contului.</strong> La prima deschidere, aplicația creează automat un cont anonim (un identificator aleatoriu), fără nume, email sau telefon. Sesiunea se păstrează criptat pe telefon.</li>
+      <li><strong>Date de cont, doar dacă alegi să le adaugi.</strong> Când creezi un cont permanent cu Google, Apple sau email și parolă, păstrăm adresa de email și datele de profil trimise de furnizorul de autentificare (de exemplu numele). Parola e stocată doar criptat (hash) de furnizorul de autentificare.</li>
+      <li><strong>Conținutul călătoriilor tale.</strong> Nume, destinație, date, număr de călători, monedă, zile și elemente de itinerariu (titluri, ore, locuri, notițe), detalii de zbor și de mașină închiriată, bugetul și versiunile salvate ale planului.</li>
+      <li><strong>Cheltuieli și poze de bonuri.</strong> Data, comerciantul, categoria, suma, moneda, metoda de plată (numerar, card sau altele, fără date de card) și, dacă fotografiezi un bon, poza lui. Pozele stau într-un spațiu de stocare privat, accesibil doar contului tău.</li>
+      <li><strong>Achiziții.</strong> Ce produs ai cumpărat, când, identificatorul tranzacției și creditele primite și folosite. Nu primim și nu stocăm datele cardului: plata e procesată de Google Play sau App Store.</li>
+      <li><strong>Locația telefonului</strong>, doar dacă dai permisiunea și doar cât aplicația e deschisă, ca să te arătăm pe harta zilei. Poziția nu se trimite serverelor noastre și nu se salvează.</li>
+      <li><strong>Preferințe locale</strong> (temă, limbă, prețuri de carburant, mesaje deja văzute), stocate doar pe telefon.</li>
+      <li><strong>Date tehnice.</strong> Serverele noastre și ale furnizorilor primesc, ca orice serviciu online, adresa IP și informații despre cereri, în jurnale tehnice păstrate cel mult 30 de zile. Numărăm scanările de bonuri pe cont, ca să limităm abuzul.</li>
+    </ul>
+    <p>Nu afișăm reclame, nu folosim servicii de analiză (analytics) și nu vindem date.</p>
+  </section>
+
+  <section>
+    <h2>3. De ce le prelucrăm și pe ce temei</h2>
+    <ul>
+      <li>Ca să îți oferim aplicația (planuri, buget, cheltuieli, sincronizare între telefoane): executarea contractului (art. 6 alin. 1 lit. b GDPR).</li>
+      <li>Ca să citim automat un bon, atunci când tu apeși scanarea: executarea contractului, la cererea ta.</li>
+      <li>Ca să evidențiem achizițiile și creditele: executarea contractului și obligații legale.</li>
+      <li>Ca să protejăm serviciul (limite de utilizare, securitate): interesul nostru legitim.</li>
+      <li>Locația telefonului: consimțământul tău, dat prin permisiunea Android sau iOS, pe care îl poți retrage oricând din setările telefonului.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Cu cine împărtășim datele</h2>
+    <p>Folosim furnizori care prelucrează date doar în numele nostru:</p>
+    <div class="table">
+      <table>
+        <tr><th>Furnizor</th><th>Ce primește</th><th>Pentru ce</th></tr>
+        <tr><td>Supabase</td><td>Datele contului și ale călătoriilor, pozele bonurilor</td><td>Bază de date, autentificare, stocare fișiere, funcții pe server</td></tr>
+        <tr><td>RevenueCat</td><td>Identificatorul contului, istoricul achizițiilor din magazin</td><td>Gestionarea achizițiilor</td></tr>
+        <tr><td>Google Play / App Store</td><td>Datele de plată (direct, nu prin noi)</td><td>Procesarea plății</td></tr>
+        <tr><td>Google, Apple (autentificare)</td><td>Datele contului tău la ei, dacă te conectezi cu ei</td><td>Conectare</td></tr>
+        <tr><td>Anthropic (Claude)</td><td>Poza bonului și moneda și datele călătoriei, doar când scanezi un bon; texte publice despre locuri, pentru traducere</td><td>Citirea automată a bonului, traduceri</td></tr>
+        <tr><td>Google Maps Platform</td><td>Căutările de locuri, adresele și coordonatele din itinerariu; harta se încarcă direct de la Google</td><td>Căutare locuri, distanțe și timpi de deplasare, hartă</td></tr>
+        <tr><td>Duffel, AeroDataBox</td><td>Aeroporturile, datele și numărul de pasageri căutate, numărul zborului</td><td>Căutare zboruri și starea zborului</td></tr>
+        <tr><td>Viator, Ticketmaster</td><td>Destinația și perioada căutate</td><td>Tururi și evenimente</td></tr>
+        <tr><td>OpenWeather</td><td>Coordonatele locurilor din itinerariu și datele</td><td>Vremea</td></tr>
+        <tr><td>Unsplash, Wikipedia / Wikidata / Wikivoyage, Frankfurter</td><td>Numele destinației sau al locului, monedele</td><td>Poze de copertă, informații despre locuri, cursuri valutare</td></tr>
+      </table>
+    </div>
+    <p>Căutările către acești furnizori pleacă de pe serverele noastre, fără identificatorul contului tău, emailul sau adresa ta IP. Excepții: harta Google și unele imagini (de exemplu fotografii din Wikipedia) se încarcă direct pe telefon, deci acei furnizori văd adresa IP. Nu vindem și nu închiriem date. Le putem divulga doar dacă legea ne obligă.</p>
+  </section>
+
+  <section>
+    <h2>5. Transferuri în afara Spațiului Economic European</h2>
+    <p>Unii furnizori (de exemplu Anthropic, RevenueCat, Google) prelucrează date în Statele Unite, pe baza Cadrului UE–SUA privind protecția datelor sau a clauzelor contractuale standard aprobate de Comisia Europeană.</p>
+  </section>
+
+  <section>
+    <h2>6. Cât păstrăm datele</h2>
+    <ul>
+      <li>Contul și călătoriile: cât timp ai contul. Le poți șterge oricând.</li>
+      <li>Ciorna unui plan nemodificat 7 zile se șterge automat; versiunile salvate rămân.</li>
+      <li>Pozele bonurilor: cât timp există cheltuiala; se șterg odată cu cheltuiala, cu călătoria sau cu contul.</li>
+      <li>Achizițiile: se șterg odată cu contul. Înregistrările plăților rămân la Google Play sau App Store, care procesează plata.</li>
+      <li>Jurnalele tehnice: cel mult 30 de zile.</li>
+      <li>Un cont anonim pe care nu l-ai legat de email, Google sau Apple se pierde de pe telefon dacă dezinstalezi aplicația; datele lui rămân pe server până le ștergi sau ne scrii.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Drepturile tale</h2>
+    <p>Ai dreptul de acces, rectificare, ștergere, restricționare, portabilitate și opoziție, și dreptul de a retrage consimțământul. Poți șterge călătorii și cheltuieli direct în aplicație, iar contul din <strong>Profil › Datele tale › Șterge contul și datele</strong> sau după pașii de pe <a href="stergere-cont.html">pagina de ștergere a contului</a>. Pentru celelalte cereri scrie la <strong>mpanciu@gmail.com</strong>; răspundem în cel mult o lună. Poți depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (dataprotection.ro).</p>
+  </section>
+
+  <section>
+    <h2>8. Securitate</h2>
+    <p>Toate conexiunile sunt criptate (HTTPS). Fiecare cont vede doar datele lui (reguli de acces la nivel de rând în baza de date), pozele bonurilor sunt private, iar cheile furnizorilor externi stau doar pe server.</p>
+  </section>
+
+  <section>
+    <h2>9. Copii</h2>
+    <p>WanderPlan nu se adresează persoanelor sub 18 ani și nu colectăm intenționat datele lor.</p>
+  </section>
+
+  <section>
+    <h2>10. Modificări</h2>
+    <p>Dacă schimbăm politica, actualizăm data de sus și te anunțăm în aplicație când schimbarea e importantă.</p>
+  </section>
+</main>
+</body>
+</html>
